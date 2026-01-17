@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Failed</title>
+<style>
+  body {
+    margin: 0;
+    background-color: #000; /* Black background */
+    font-family: Arial, sans-serif;
+    color: #fff; /* default text color */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+  }
+
+  .icon {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 60px;
+    color: white;
+    font-weight: bold;
+  }
+
+  h1 {
+    color: orange;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  p {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 40px;
+    max-width: 300px;
+  }
+
+  .btn {
+    background-color: #FFD700; /* Yellow button */
+    color: #000; /* black text */
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .btn:hover {
+    opacity: 0.9;
+  }
+</style>
+</head>
+
+<body>
+
+  <div class="icon">✕</div>
+  <h1>Transaction verification failed!</h1>
+  <p>Your payment could not be completed.<br>Reason: No payment received from you or invalid payment method.</p>
+
+  <a href="dashboard.html" class="btn">GO HOME</a>
+
+</body>
+</html>

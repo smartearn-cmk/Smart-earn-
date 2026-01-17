@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feature Locked</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    font-family: Arial, sans-serif;
+    color:white;
+}
+
+/* Header */
+.header{
+    background:#FFD700;
+    color:black;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+    font-size:20px;
+}
+
+/* Card */
+.card{
+    background:#111;
+    margin:40px 20px;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(255,215,0,0.4);
+}
+
+/* Text */
+.card p{
+    font-size:18px;
+    color:#FFD700;
+    line-height:1.5;
+}
+
+/* Button */
+.btn{
+    margin-top:20px;
+    background:#FFD700;
+    border:none;
+    padding:15px;
+    width:100%;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    color:black;
+    cursor:pointer;
+}
+
+.btn:active{
+    transform:scale(0.97);
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+    Feature Locked
+</div>
+
+<div class="card">
+    <p>
+        You have to activate this feature with <br>
+        <strong>₦5,000 naira</strong>
+    </p>
+
+    <button class="btn" onclick="history.back()">
+        GO BACK
+    </button>
+</div>
+
+</body>
+</html>
